@@ -6,5 +6,5 @@ Rust backports for OpenWrt `21.02`
 
 ```bash 
 rm -rf feeds/packages/lang/rust
-git clone https://github.com/yangxu52/openwrt-rust-backports -b 1.85.x feeds/packages/lang/rust
+git clone https://github.com/yangxu52/openwrt-rust-backports -b 1.90.x feeds/packages/lang/rust
 ```
